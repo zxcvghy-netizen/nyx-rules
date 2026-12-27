@@ -1,5 +1,5 @@
 # Nyx Auto-Updated Split-Routing Rules (1995 entries)
-# Updated: 2026-12-27 02:23 UTC
+# Updated: 2026-12-27 23:38 UTC
 # Source: MetaCubeX/meta-rules-dat + custom_include.txt - custom_exclude.txt
 
 0emm.com
