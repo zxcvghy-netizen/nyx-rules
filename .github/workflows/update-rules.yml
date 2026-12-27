@@ -1,0 +1,33 @@
+name: Auto Update Nyx Split-Routing Rules
+
+on:
+  schedule:
+    # 每天北京时间 04:00 (UTC 20:00) 自动拉取上游规则并更新
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build exit-unlock.txt from upstream geosite lists
+        run: python3 scripts/build_rules.py
+
+      - name: Commit and push if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exit-unlock.txt
+          if git diff --cached --quiet; then
+            echo "No rule changes today."
+          else
+            CNT=$(grep -cvE '^[[:space:]]*(#|$)' exit-unlock.txt || echo 0)
+            git commit -m "chore(rules): auto-update exit-unlock.txt (${CNT} rules)"
+            git push
+          fi
