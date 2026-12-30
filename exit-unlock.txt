@@ -1,5 +1,5 @@
-# Nyx Auto-Updated Split-Routing Rules (1995 entries)
-# Updated: 2026-12-29 02:52 UTC
+# Nyx Auto-Updated Split-Routing Rules (2012 entries)
+# Updated: 2026-12-30 01:16 UTC
 # Source: MetaCubeX/meta-rules-dat + custom_include.txt - custom_exclude.txt
 
 0emm.com
@@ -1268,6 +1268,7 @@ o.pki.goog
 o1158394.ingest.us.sentry.io
 o207216.ingest.sentry.io
 o207216.ingest.us.sentry.io
+o30969.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 oaistatic.com
@@ -1639,6 +1640,8 @@ starwarskids.com
 static.siege-amazon.com
 stcroixmosquito.com
 stcroixmosquitoproject.com
+stitch.google.com
+stitch.googleapis.com
 stitch.withgoogle.com
 streamingdisney.net
 stripe-terminal-local-reader.net
@@ -1850,11 +1853,16 @@ youtube.co.hu
 youtube.co.id
 youtube.co.il
 youtube.co.in
+youtube.co.it
 youtube.co.jp
 youtube.co.ke
 youtube.co.kr
 youtube.co.ma
+youtube.co.me
+youtube.co.ni
+youtube.co.nl
 youtube.co.nz
+youtube.co.rs
 youtube.co.th
 youtube.co.tz
 youtube.co.ug
@@ -1871,6 +1879,7 @@ youtube.com.bo
 youtube.com.br
 youtube.com.by
 youtube.com.co
+youtube.com.cy
 youtube.com.do
 youtube.com.ec
 youtube.com.ee
@@ -1884,6 +1893,7 @@ youtube.com.hn
 youtube.com.hr
 youtube.com.jm
 youtube.com.jo
+youtube.com.kh
 youtube.com.kw
 youtube.com.lb
 youtube.com.lv
@@ -1916,6 +1926,7 @@ youtube.cr
 youtube.cz
 youtube.de
 youtube.dk
+youtube.ec
 youtube.ee
 youtube.es
 youtube.fi
@@ -1924,8 +1935,10 @@ youtube.ge
 youtube.gr
 youtube.gt
 youtube.hk
+youtube.hn
 youtube.hr
 youtube.hu
+youtube.id
 youtube.ie
 youtube.in
 youtube.iq
@@ -1936,6 +1949,7 @@ youtube.jp
 youtube.kr
 youtube.kz
 youtube.la
+youtube.li
 youtube.lk
 youtube.lt
 youtube.lu
@@ -1977,6 +1991,7 @@ youtube.ua
 youtube.ug
 youtube.uy
 youtube.vn
+youtubebrandcast.com
 youtubeeducation.com
 youtubefanfest.com
 youtubegaming.com
@@ -1988,6 +2003,8 @@ youtubego.id
 youtubego.in
 youtubekids.com
 youtubemobilesupport.com
+youtubemusic.com
+youtubetv.com
 yt.be
 zukunftswerkstatt.de
 cidr:108.177.0.0/17
