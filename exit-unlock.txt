@@ -1,5 +1,5 @@
-# Nyx Auto-Updated Split-Routing Rules (2012 entries)
-# Updated: 2026-12-30 01:16 UTC
+# Nyx Auto-Updated Split-Routing Rules (2019 entries)
+# Updated: 2026-12-31 00:57 UTC
 # Source: MetaCubeX/meta-rules-dat + custom_include.txt - custom_exclude.txt
 
 0emm.com
@@ -42,8 +42,12 @@ adgoogle.net
 admeld.com
 admob-cn.com
 admob.com
+ads-api.tiktok.com
+ads-api.twitter.com
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
+ads.tiktok.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -92,6 +96,7 @@ amebaownd.com
 amebaowndme.com
 ameblo.jp
 analytics-alv.google.com
+analytics-sg.tiktok.com
 analytics.google.com
 analytics.tiktok.com
 android
@@ -376,6 +381,7 @@ cursor.com
 cursor.sh
 cursorapi.com
 cursorvm.com
+d1mgq2hv32qvw2.cloudfront.net
 d1v5ir2lpwr8os.cloudfront.net
 d22qjgkvxw22r6.cloudfront.net
 d25xi40x97liuc.cloudfront.net
@@ -671,6 +677,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 google-syndication.com
 google.ad
 google.ae
+google.ai
 google.al
 google.am
 google.as
