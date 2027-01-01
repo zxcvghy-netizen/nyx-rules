@@ -1,5 +1,5 @@
-# Nyx Auto-Updated Split-Routing Rules (2019 entries)
-# Updated: 2026-12-31 00:57 UTC
+# Nyx Auto-Updated Split-Routing Rules (2021 entries)
+# Updated: 2027-01-01 01:18 UTC
 # Source: MetaCubeX/meta-rules-dat + custom_include.txt - custom_exclude.txt
 
 0emm.com
@@ -48,6 +48,7 @@ ads-pixiv.net
 ads-sg.tiktok.com
 ads-twitter.com
 ads.tiktok.com
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -904,6 +905,7 @@ googlefiber.com
 googlefiber.net
 googlefinland.com
 googleflights-cn.net
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com
